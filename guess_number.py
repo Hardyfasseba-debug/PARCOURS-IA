@@ -8,3 +8,6 @@ if utilisateur < ordinateur:
 
 elif utilisateur > ordinateur:
     print("Le nombre que vous avez choisi est supérieur au nombre choisi par l'ordinateur.")
+
+else:
+    print("Félicitations! Vous avez deviné le nombre choisi par l'ordinateur.")
