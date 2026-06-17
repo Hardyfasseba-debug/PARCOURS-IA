@@ -8,3 +8,8 @@ while True:
 
     elif utilisateur > ordinateur:
         print("C'est moins !")
+
+    else:
+        print("Bravo ! Vous avez trouvé le nombre.")
+        break
+    
