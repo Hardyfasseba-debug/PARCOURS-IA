@@ -7,3 +7,7 @@ while True:
     essais += 1
     if utilisateur < ordinateur:
         print("C'est plus !")
+    elif utilisateur > ordinateur:
+        print("C'est moins !")
+
+   
