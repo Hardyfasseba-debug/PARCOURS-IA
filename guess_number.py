@@ -9,5 +9,8 @@ while True:
         print("C'est plus !")
     elif utilisateur > ordinateur:
         print("C'est moins !")
+    else:
+        print(f"Super ! Vous avez trouvé le nombre en {essais} essais.")
+        break
 
    
