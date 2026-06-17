@@ -5,3 +5,6 @@ while True:
     utilisateur = int(input("Entrez un nombre entre 1 et 100: "))
     if utilisateur < ordinateur:
         print("C'est plus !")
+
+    elif utilisateur > ordinateur:
+        print("C'est moins !")
